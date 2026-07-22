@@ -1,0 +1,314 @@
+# SISTEMA DE ACADEMIA - CHECKLIST
+
+========================================================
+AUTENTICAÇÃO
+========================================================
+
+☐ Login
+☐ Logout
+☐ Recuperação de senha
+☐ Alteração de senha
+☐ JWT
+☐ Refresh Token
+☐ Controle de sessão
+☐ Lembrar-me
+☐ Confirmação de e-mail
+☐ Bloqueio após várias tentativas de login
+
+========================================================
+USUÁRIOS
+========================================================
+
+☐ CRUD de usuários
+☐ Ativar usuário
+☐ Desativar usuário
+☐ Foto de perfil
+☐ Alteração de dados
+☐ Alteração de senha
+☐ Controle de permissões (RBAC)
+☐ Histórico de alterações
+
+========================================================
+ALUNOS
+========================================================
+
+☐ Cadastro
+☐ Edição
+☐ Exclusão lógica
+☐ Pesquisa
+☐ Paginação
+☐ Upload de foto
+☐ Dados pessoais
+☐ Contato
+☐ Endereço
+☐ Objetivo
+☐ Situação
+☐ Data de matrícula
+☐ Histórico completo
+☐ Observações
+
+========================================================
+PROFESSORES
+========================================================
+
+☐ Cadastro
+☐ Edição
+☐ Exclusão
+☐ Especialidade
+☐ Formação
+☐ Horários
+☐ Agenda
+☐ Foto
+☐ Observações
+
+========================================================
+PLANOS
+========================================================
+
+☐ CRUD
+☐ Plano Mensal
+☐ Plano Trimestral
+☐ Plano Semestral
+☐ Plano Anual
+☐ Plano Personalizado
+☐ Valor
+☐ Benefícios
+☐ Situação
+
+========================================================
+FINANCEIRO
+========================================================
+
+☐ Cadastro de pagamentos
+☐ PIX
+☐ Cartão
+☐ Dinheiro
+☐ Histórico
+☐ Inadimplentes
+☐ Parcelamentos
+☐ Descontos
+☐ Cupons
+☐ Estorno
+☐ Vencimentos
+☐ Fluxo de caixa
+☐ Receita mensal
+
+========================================================
+TREINOS
+========================================================
+
+☐ CRUD
+☐ Treino A
+☐ Treino B
+☐ Treino C
+☐ Treino D
+☐ Treino E
+☐ Observações
+☐ Data de criação
+☐ Professor responsável
+
+========================================================
+EXERCÍCIOS
+========================================================
+
+☐ CRUD
+☐ Grupo muscular
+☐ Nome
+☐ Descrição
+☐ Séries
+☐ Repetições
+☐ Descanso
+☐ Carga
+☐ Vídeo
+☐ Imagem
+☐ Observações
+☐ Dificuldade
+
+========================================================
+AVALIAÇÕES FÍSICAS
+========================================================
+
+☐ Peso
+☐ Altura
+☐ IMC
+☐ Massa magra
+☐ Massa gorda
+☐ Percentual de gordura
+☐ Braço
+☐ Peitoral
+☐ Cintura
+☐ Abdômen
+☐ Quadril
+☐ Coxa
+☐ Panturrilha
+☐ Fotos
+☐ Histórico
+☐ Comparação
+
+========================================================
+FREQUÊNCIA
+========================================================
+
+☐ Registro de entrada
+☐ Registro de saída
+☐ Histórico
+☐ Dias treinados
+☐ Frequência mensal
+☐ Frequência anual
+☐ Gráficos
+
+========================================================
+AGENDA
+========================================================
+
+☐ Agendamento de avaliação
+☐ Agendamento com professor
+☐ Calendário
+☐ Horários disponíveis
+☐ Cancelamento
+☐ Reagendamento
+
+========================================================
+DASHBOARD
+========================================================
+
+☐ Receita
+☐ Novos alunos
+☐ Alunos ativos
+☐ Alunos inativos
+☐ Inadimplentes
+☐ Frequência
+☐ Planos vendidos
+☐ Avaliações realizadas
+☐ Gráficos
+
+========================================================
+RELATÓRIOS
+========================================================
+
+☐ Receita
+☐ Frequência
+☐ Avaliações
+☐ Alunos ativos
+☐ Inadimplentes
+☐ Professores
+☐ Treinos
+☐ Exportar PDF
+☐ Exportar Excel
+
+========================================================
+NOTIFICAÇÕES
+========================================================
+
+☐ Plano vencendo
+☐ Pagamento vencido
+☐ Nova avaliação
+☐ Novo treino
+☐ Mensagem recebida
+
+========================================================
+CHAT
+========================================================
+
+☐ Chat aluno-professor
+☐ Histórico
+☐ Notificações
+
+========================================================
+LOJA
+========================================================
+
+☐ Produtos
+☐ Estoque
+☐ Vendas
+☐ Histórico
+☐ Categorias
+
+========================================================
+EQUIPAMENTOS
+========================================================
+
+☐ Cadastro
+☐ Situação
+☐ Manutenção
+☐ Fornecedor
+☐ Localização
+
+========================================================
+PROMOÇÕES
+========================================================
+
+☐ Cupons
+☐ Descontos
+☐ Campanhas
+☐ Programa de indicação
+
+========================================================
+ÁREA DO ALUNO
+========================================================
+
+☐ Visualizar treino
+☐ Visualizar avaliações
+☐ Visualizar pagamentos
+☐ Visualizar frequência
+☐ Evolução física
+☐ Agenda
+
+========================================================
+ADMINISTRAÇÃO
+========================================================
+
+☐ Configurações
+☐ Controle de usuários
+☐ Controle de permissões
+☐ Logs
+☐ Backup
+☐ Personalização
+
+========================================================
+AUDITORIA
+========================================================
+
+☐ Quem alterou
+☐ Data
+☐ Hora
+☐ IP
+☐ Navegador
+☐ Ação realizada
+
+========================================================
+IA (VERSÃO 2.0)
+========================================================
+
+☐ Chat com IA
+☐ Sugestão automática de treino
+☐ Análise da evolução física
+☐ Previsão de abandono
+☐ Previsão de inadimplência
+☐ Recomendar aumento de carga
+☐ Resumo da evolução do aluno
+☐ Recomendações personalizadas
+
+========================================================
+FUNCIONALIDADES GERAIS
+========================================================
+
+☐ Pesquisa global
+☐ Paginação
+☐ Ordenação
+☐ Filtros
+☐ Upload de imagens
+☐ Upload de documentos
+☐ Responsividade
+☐ Tema claro
+☐ Tema escuro
+☐ Logs de erro
+☐ Swagger
+☐ Testes automatizados
+☐ Docker
+☐ Deploy
+☐ README completo
+☐ Documentação da API
+☐ Modelo do banco
+☐ Diagramas
+☐ CI/CD (GitHub Actions)
